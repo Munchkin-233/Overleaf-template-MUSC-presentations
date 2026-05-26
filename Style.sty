@@ -1,0 +1,122 @@
+\mode<presentation>
+
+\newif\ifbeamer@secheader
+\beamer@secheaderfalse
+
+%\DeclareOptionBeamer{secheader}{\beamer@secheadertrue}
+\ProcessOptionsBeamer
+
+
+% ===== PACKAGES =====
+\usepackage{xcolor}
+
+% ===== COLOR DEFINITIONS =====
+\xdefinecolor{LightGrey}{RGB}{228,228,228}
+\xdefinecolor{hkustblue}{RGB}{0,22,65}
+\definecolor{muscblue}{HTML}{005288}
+\definecolor{muscyellow}{HTML}{FCC743}
+\definecolor{muscdarkblue}{HTML}{082441}
+\definecolor{muscbrightblue}{HTML}{276CD8}
+
+% ===== THEMES =====
+\useoutertheme[footline=authorinstitutetitle,subsection=false]{smoothbars}
+\useinnertheme{circles}
+
+% ===== FONTS =====
+\setbeamerfont{frametitle}{size=\large}
+
+% ===== TEMPLATES =====
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{caption}[numbered]
+
+% ===== STRUCTURE & PALETTE =====
+\setbeamercolor{structure}{fg=muscblue}
+\setbeamercolor{palette primary}{fg=white, bg=muscbrightblue}
+\setbeamercolor{palette secondary}{fg=white, bg=muscblue}
+\setbeamercolor{palette tertiary}{fg=white, bg=muscdarkblue}
+\setbeamercolor{palette quaternary}{fg=LightGrey, bg=muscdarkblue}
+
+% ===== HEADLINE =====
+\setbeamercolor{headline}{bg=muscdarkblue, fg=white}
+\setbeamercolor{section in head}{bg=yellow, fg=white}
+\setbeamercolor{subsection in head}{bg=muscdarkblue, fg=white}
+\setbeamercolor{mini frame}{fg=muscyellow}
+
+% ===== FOOTLINE =====
+\setbeamercolor{footline}{bg=muscblue}
+\setbeamercolor{section in foot}{fg=LightGrey, bg=muscblue}
+\setbeamercolor{subsection in foot}{fg=muscblue, bg=LightGrey}
+
+\makeatletter
+\newcommand{\frameofframes}{/}
+\newcommand{\setframeofframes}[1]{\renewcommand{\frameofframes}{#1}}
+\setbeamertemplate{footline}{
+    \leavevmode%
+    \hbox{%
+    \begin{beamercolorbox}[wd=.3\paperwidth,ht=2.25ex,dp=1ex,center]{section in foot}%
+        \usebeamerfont{}
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=.4\paperwidth,ht=2.25ex,dp=1ex,center]{subsection in foot}%
+        \usebeamerfont{title in head/foot}\insertshorttitle
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.3\paperwidth,ht=2.25ex,dp=1ex,right]{section in foot}
+        June 2026 \hspace*{12ex} \insertframenumber{} / \inserttotalframenumber\hspace*{2ex}
+    \end{beamercolorbox}}%
+    \vskip0pt%
+}
+\makeatother
+
+% ===== FRAME & TITLE COLORS =====
+\setbeamercolor{frametitle}{bg=muscblue, fg=white}
+\setbeamercolor{title}{bg=muscblue}
+\setbeamercolor{titlelike}{fg=white, bg=muscblue}
+
+% ===== BLOCKS =====
+\setbeamercolor{block title}{bg=muscblue, fg=white}
+
+% ===== BULLETS & ITEMS =====
+\setbeamercolor{itemize item}{fg=muscbrightblue}
+\setbeamercolor{itemize subitem}{fg=muscblue}
+\setbeamercolor{itemize subsubitem}{fg=muscdarkblue}
+\setbeamercolor{item projected}{fg=white} 
+
+
+%--------------archived below----------------
+%% try
+%\setbeamercolor{block title}{bg=muscblue,fg=white}
+%\setbeamercolor*{block title example}{use={normal text,example text},bg=white,fg=muscblue}
+%\setbeamercolor{fine separation line}{}     % a thin separation line
+
+%if beamer style is \useoutertheme{sidebar} 
+%\setbeamercolor{palette sidebar primary}{use=normal text,fg=normal text.fg}
+%\setbeamercolor{palette sidebar quaternary}{use=structure,fg=structure.fg}
+%\setbeamercolor{palette sidebar secondary}{use=structure,fg=structure.fg}
+%\setbeamercolor{palette sidebar tertiary}{use=normal text,fg=normal text.fg}
+%\setbeamercolor{palette sidebar quaternary}{fg=white}
+%\setbeamercolor{section in sidebar}{fg=brown}
+%\setbeamercolor{section in sidebar shaded}{fg=grey}
+%\setbeamercolor{separation line}{}
+%\setbeamercolor{sidebar}{bg=muscblue}
+%\setbeamercolor{sidebar}{parent=palette primary}
+%\setbeamercolor{structure}{fg=muscblue}
+%\setbeamercolor{subsection in sidebar}{fg=brown}
+%\setbeamercolor{subsection in sidebar shaded}{fg=grey} 
+
+
+
+
+% below is code if i want at the beginning of each section [ a table of content ]
+
+% \AtBeginSection[]{
+% 	\begin{frame}
+% 		\tableofcontents[sectionstyle=show/shaded,subsectionstyle=show/shaded/hide,subsubsectionstyle=show/shaded/hide]
+% 	\end{frame}
+% }
+% \AtBeginSubsection[]{
+% 	\begin{frame}
+% 		\tableofcontents[sectionstyle=show/shaded,subsectionstyle=show/shaded/hide,subsubsectionstyle=show/shaded/hide]
+% 	\end{frame}
+% }
+
+\mode
+<all>

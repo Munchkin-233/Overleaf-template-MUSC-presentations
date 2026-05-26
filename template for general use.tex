@@ -1,0 +1,289 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Proposal presentation - 40min
+% based on coauthored template 
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[aspectratio=169]{beamer}
+\usefonttheme{serif} % set up font 
+\usepackage[T1]{fontenc} 
+\usepackage{fourier} 
+% see "http://faq.ktug.org/wiki/uploads/MathFonts.pdf" for other options
+\usepackage{hyperref}
+\usepackage{latexsym,amsmath,xcolor,multicol,booktabs,calligra}
+\usepackage{graphicx,pstricks,listings,stackengine}
+\usepackage{lipsum}
+
+\usepackage[ maxnames=2, style=numeric-comp, backref=true, backend=biber,style=authoryear , maxbibnames=99]{biblatex}
+% Use \cite, \footcite, \parencite, etc. \supercite
+% Is only compatible if style is numeric. Styles: numeric, numeric-comp, authoryear, etc. 
+\addbibresource{references.bib} 
+% put bib in separate file
+%\setbeamertemplate{bibliography item}[text] % Use to remove icons from bibliography
+\usepackage{datetime}
+\newdateformat{specialdate}{\THEYEAR-\twodigit{\THEMONTH}-\twodigit{\THEDAY}}
+\usepackage{xurl}  %  allow URLs to break at any character,
+
+\lstset{
+    basicstyle=\ttfamily\small,
+    keywordstyle=\bfseries\color{deepblue},
+    emphstyle=\ttfamily\color{muscbrightblue},    % Custom highlighting style
+    stringstyle=\color{deepgreen},
+    numbers=left,
+    numberstyle=\small\color{halfgray},
+    rulesepcolor=\color{red!20!green!20!blue!20},
+    frame=shadowbox,
+}
+
+%- --- title page- --- --- --- --- --- 
+\author{name}
+\title{title}
+\subtitle{subtitle}
+\institute{
+    xxx@musc.edu \\
+    Department of xxx \\ 
+}
+%\date{\small xx/xx/xxxx}
+\usepackage{Style}
+
+
+% -------title page-----------
+\begin{document}
+
+\begin{frame}
+    \titlepage
+    %\vspace*{-0.6cm}
+    \begin{figure}[htpb]
+        \begin{center}
+            \includegraphics[keepaspectratio, scale=0.2]{logo/MUSC_logo_blue_rgb.png}
+        \end{center}
+    \end{figure}
+\end{frame}
+
+% \begin{frame}    
+% \tableofcontents[sectionstyle=show,
+% subsectionstyle=show/shaded/hide,
+% subsubsectionstyle=show/shaded/hide]
+% \end{frame}
+
+
+
+% Introduction --- --- --- --- --- --- --- --- --- --- --- --
+
+\section{Introduction}
+\begin{frame}{Background and Motivation}
+	\frametitle<presentation>{Background and Motivation}
+	\begin{block}{Why to give a presentation:}
+		\begin{itemize}
+			\item show the main arguments and results of your work
+			\item produce interest to read the full paper/report
+			\item goal: be educational and also entertaining
+		\end{itemize}
+	\end{block}
+	\begin{block}{Advantages of using \LaTeX ~with the beamer package:}
+		\begin{itemize}
+			\item very easy if the report is already written in \LaTeX
+			\item  
+			\item     
+		\end{itemize}
+	\end{block}
+\end{frame}
+
+\begin{frame}{Research question}
+
+   this is a Research question.
+
+\end{frame}
+
+
+
+%------------------------------------------------
+%	figure + reference slide
+%------------------------------------------------
+\subsection{figure+citation}
+\begin{frame}
+
+    \frametitle{} 
+    \framesubtitle{}
+
+    \vspace{0mm}
+
+    \begin{figure}
+        \includegraphics[width=0.5\linewidth]{logo/MUSC_logo_blue_rgb.png}
+    \end{figure}
+
+    \vspace{1mm}
+    
+    \begin{quote}
+    \begin{flushright}
+        % Manual reference: Einstein A. et al., Phys Rev 47(10), 1935 \\
+        %Or bibtex citation -  with link to bibliography on the last slide
+        \parencite{einstein1935can}
+    \end{flushright}
+    \end{quote}
+
+\end{frame}
+
+
+% Motivation --- --- --- --- --- --- --- --- --- --- --- 
+\section{Motivation}
+\begin{frame}{Research gap}
+
+   this is a Literature gap.
+
+\end{frame}
+
+\begin{frame}{Research question}
+
+   this is a Literature Review.
+
+\end{frame}
+
+% Aims --- --- --- --- --- --- --- --- --- --- --- 
+\section{Aims Overview}
+\begin{frame}{Aims}
+    \begin{itemize}
+        \item different themes which are usable in practice
+    \end{itemize}
+\end{frame}
+
+
+% figures 
+\begin{frame}
+	\frametitle< presentation> {Figures}
+	\begin{figure}
+		\centering
+			\includegraphics[height=5cm]{logo/MUSC_logo_blue_rgb.png}
+		\caption{Logo of the university.}
+		\label{fig:unilogo}
+	\end{figure}
+\end{frame}
+
+
+
+%-----------new section -------------
+\section{Theoretical Framework}
+
+% double frame - theorem and proof
+\subsection{Theorems/Proofs}
+
+\begin{frame}
+  \frametitle{Theorem and Proof}
+	\begin{theorem}
+ There is no largest prime number 
+\end{theorem}
+
+\begin{proof}
+\begin{itemize}
+\item Suppose $p$ ... the largest prime\pause
+\item Let $q$ be the product of the first $p$ numbers\pause
+\item Then $q+1$ is not divisible by any of them\pause
+\item Thus $q+1$ is a prime number larger than $p$.\pause
+\end{itemize}
+
+\end{proof}
+\end{frame}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+% Simulations --- --- --- --- --- --- --- --- --- --- --- 
+\section{Simulations}
+\begin{frame}
+    \begin{itemize}
+        \item First level
+            \begin{itemize}
+                \item Second level
+                    \begin{itemize}
+                        \item Third level
+                    \end{itemize}
+                \item Another second level
+            \end{itemize}
+        \item Back to first level
+    \end{itemize}
+\end{frame}
+
+
+
+
+
+
+\section{Ending pages}  
+\subsection{ACKNOWLEDGEMENTS}
+%------------------------------------------------
+% SLIDE - ACKNOWLEDGEMENTS
+%------------------------------------------------
+\begin{frame}[plain]
+\frametitle{ACKNOWLEDGEMENTS}  
+    \begin{columns}[t] 
+
+        \column{0.55\textwidth} 
+        \vspace{-1mm}
+        \begin{figure}
+            \centering 
+            \includegraphics[width=0.3\linewidth]{logo/MUSC_logo_blk_rgb.png}
+        \end{figure}
+        \vspace{-1mm}
+
+        \begin{columns}[t]
+            \column{0.48\textwidth} 
+            {\small
+            \textbf{\textcolor{muscblue}{Collaborators}}\\
+            Aaaa Bbbb, PhD\\
+            Cccc Dddd, MD\\
+            ~\\
+            \textbf{\textcolor{muscblue}{NIH Grants}}\\
+            \textbf{R01} XX012345\\
+            \textbf{R21} XX678901
+            }  
+
+            \column{0.48\textwidth} 
+            {\small
+            \textbf{\textcolor{muscblue}{Postdocs}}\\
+            Aaaa Bbbb, PhD (\textbf{A})\\
+            Cccc Dddd, MD\\
+            ~\\
+            \textbf{\textcolor{muscblue}{PhD Students}}\\
+            Aaaa Bbbb, PhD (\textbf{B})\\
+            Cccc Dddd, MD
+            }
+        \end{columns}
+
+        \column{0.4\textwidth}
+        \vspace{-14mm}
+        \begin{figure}
+            \includegraphics[width=0.5\linewidth]{logo/MUSC_logo_blk_rgb.png}
+        \end{figure}
+
+    \end{columns}
+\end{frame}
+
+\subsection*{References}
+\begin{frame}[allowframebreaks, fragile]{References}
+    \printbibliography % biblatex - calls on the reference defined at the top
+\end{frame}
+
+
+
+\subsection{Contact info}
+% --- Thank you slide ---
+\begin{frame}
+\begin{center}
+{ Thank you!}\\
+\vspace{1em}
+{Questions?}
+\end{center}
+\vspace{2em}
+ 
+     xxx\\[1em]
+     xxxx@musc.edu
+ 
+ 
+\end{frame}
+
+
+
+
+
+\end{document}
